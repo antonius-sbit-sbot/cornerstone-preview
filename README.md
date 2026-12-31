@@ -2,7 +2,7 @@
 
 **Cornerstone turns a small computer into a game console.** Pick up a controller, choose a game and play. No desktop, no mouse, no windows in the way.
 
-It is being built on an [Orange Pi 5 Plus](#the-orange-pi-5-plus), a small computer on a single board that isn't made for PC games. It plays them anyway: Windows games too, translated while they run.
+It is being built on an [Orange Pi 5 Plus](#the-orange-pi-5-plus), a small computer on a single board. Boards like this are often advertised for gaming. We're making that come true for PC games: Windows games too, translated while they run.
 
 > This is a preview. Cornerstone can't be downloaded yet.
 >
