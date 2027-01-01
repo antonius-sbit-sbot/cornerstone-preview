@@ -41,22 +41,27 @@ Recorded on the device while someone was playing. The videos are sharper than th
 | | |
 |---|---|
 | **Pathogenic**, plays well<br><img src="pictures/pathogenic.webp" width="400" alt="Pathogenic in play"><br>[Video, 13 seconds](videos/pathogenic.mp4) | **Hollow Knight**, plays well<br><img src="pictures/hollow-knight.webp" width="400" alt="Hollow Knight in play"><br>[Video, 13 seconds](videos/hollow-knight.mp4) |
-| **Rain World**, plays well<br><img src="pictures/rain-world.webp" width="400" alt="Rain World in play"> | **Tails of Iron**, plays well<br><img src="pictures/tails-of-iron.webp" width="400" alt="Tails of Iron in play"><br>[Video, one minute](videos/tails-of-iron.mp4) |
+| **Rain World**, plays well<br><img src="pictures/rain-world.webp" width="400" alt="Rain World in play"> | **Tails of Iron**, plays well<br><img src="pictures/tails-of-iron.webp" width="400" alt="Tails of Iron in play"><br>[Video, 30 seconds](videos/tails-of-iron.mp4) |
 | **Hades**, plays well<br><img src="pictures/hades.webp" width="400" alt="Hades in play"><br>[Video, 13 seconds](videos/hades.mp4) | **TUNIC**, plays, on the first try<br><img src="pictures/tunic.webp" width="400" alt="TUNIC in play"> |
 | **Blue Fire**, plays, a little slower in a big room<br><img src="pictures/blue-fire.webp" width="400" alt="Blue Fire in play"><br>[Video, 30 seconds](videos/blue-fire.mp4) | **Deep Rock Galactic**, plays with everything on Low, slower in the big hall between missions<br><img src="pictures/deep-rock-galactic.webp" width="400" alt="Deep Rock Galactic in play"><br>[Video, 13 seconds](videos/deep-rock-galactic.mp4) |
-| **Subnautica**, plays with everything on Low, not always evenly<br><img src="pictures/subnautica.webp" width="400" alt="Subnautica in play"> | **Wanderburg**, playable, slower the longer a run goes on<br><img src="pictures/wanderburg.webp" width="400" alt="Wanderburg in play"><br>[Video, one minute of the fight](videos/wanderburg.mp4) |
-| **Skyrim Special Edition**, runs, but slowly<br><img src="pictures/skyrim-special-edition.webp" width="400" alt="Skyrim Special Edition in play"><br>[Video, one minute of the opening](videos/skyrim-special-edition.mp4) | **Ghost of a Tale**, plays, but slowly<br><img src="pictures/ghost-of-a-tale.webp" width="400" alt="Ghost of a Tale in play"><br>[Video, half a minute](videos/ghost-of-a-tale.mp4) |
+| **Subnautica**, plays with everything on Low, not always evenly<br><img src="pictures/subnautica.webp" width="400" alt="Subnautica in play"> | **Wanderburg**, playable, slower the longer a run goes on<br><img src="pictures/wanderburg.webp" width="400" alt="Wanderburg in play"><br>[Video, 30 seconds of the fight](videos/wanderburg.mp4) |
+| **Skyrim Special Edition**, runs, but slowly<br><img src="pictures/skyrim-special-edition.webp" width="400" alt="Skyrim Special Edition in play"><br>[Video, 30 seconds of the opening](videos/skyrim-special-edition.mp4) | **Ghost of a Tale**, plays, but slowly<br><img src="pictures/ghost-of-a-tale.webp" width="400" alt="Ghost of a Tale in play"><br>[Video, half a minute](videos/ghost-of-a-tale.mp4) |
+| **Absolum**, plays well<br><img src="pictures/absolum.webp" width="400" alt="Absolum in play"> | **ANIMAL WELL**, plays well<br><img src="pictures/animal-well.webp" width="400" alt="ANIMAL WELL in play"> |
+| **Well Dweller**, plays well<br><img src="pictures/well-dweller.webp" width="400" alt="Well Dweller in play"> | **Sonic Generations**, playable<br><img src="pictures/sonic-generations.webp" width="400" alt="Sonic Generations in play"> |
+| **Valheim**, runs, but slowly<br><img src="pictures/valheim.webp" width="400" alt="Valheim in play"> | **Another Crab's Treasure**, runs, but slowly<br><img src="pictures/another-crabs-treasure.webp" width="400" alt="Another Crab's Treasure in play"> |
 
 ### How fast they run
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="pictures/speed-dark.svg">
-  <img src="pictures/speed-light.svg" alt="Frames per second in play: Pathogenic 54, Hollow Knight 51, Tails of Iron 41, Hades 34, Blue Fire 26, Wanderburg 17, Skyrim Special Edition 14, Ghost of a Tale 12">
+  <img src="pictures/speed-light.svg" alt="Frames per second in play: Absolum 60, ANIMAL WELL 60, Well Dweller 59, Pathogenic 54, Hollow Knight 51, Tails of Iron 41, Hades 34, Blue Fire 26, Sonic Generations 25, Wanderburg 17, Skyrim Special Edition 14, Valheim 14, Another Crab's Treasure 13, Ghost of a Tale 12">
 </picture>
 
 Pictures per second in 20 to 30 seconds of real play, never in a menu, at 1280x720. Blue Fire allows itself 30 at most. Wanderburg was measured in the big fight at the end of its first level; a run starts faster.
 
-Deep Rock Galactic makes about 35 and TUNIC about 27. Those two, Rain World and Subnautica get measured again before they go into the chart.
+Absolum, ANIMAL WELL, Well Dweller, Sonic Generations and Valheim are estimates, counted in a recording of the device's video stream.
+
+Deep Rock Galactic makes about 35 and TUNIC about 27. Those two, Rain World and Subnautica get measured again before they go into the chart. Supraland starts, but we haven't recorded it in play yet.
 
 ## How much power it takes
 

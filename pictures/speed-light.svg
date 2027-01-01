@@ -1,41 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" role="img" aria-label="Frames per second in play. average (bar and dot) and the lowest and highest second (line), 20 to 30 seconds each" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
-<rect width="760" height="380" fill="#ffffff"/>
-<text x="20" y="26" font-size="16" font-weight="600" fill="#191919">Frames per second in play</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 584" width="760" height="584" role="img" aria-label="Frames per second in play, every game measured. average (bar and dot) and the lowest and highest second (line), 20 to 30 seconds each" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13">
+<rect width="760" height="584" fill="#ffffff"/>
+<text x="20" y="26" font-size="16" font-weight="600" fill="#191919">Frames per second in play, every game measured</text>
 <text x="20" y="46" fill="#666666">average (bar and dot) and the lowest and highest second (line), 20 to 30 seconds each</text>
-<line x1="190.0" x2="190.0" y1="70" y2="350" stroke="#c2c2c2"/><text x="190.0" y="368" text-anchor="middle" fill="#666666">0</text>
-<line x1="330.0" x2="330.0" y1="70" y2="350" stroke="#e7e7e7"/><text x="330.0" y="368" text-anchor="middle" fill="#666666">20</text>
-<line x1="470.0" x2="470.0" y1="70" y2="350" stroke="#e7e7e7"/><text x="470.0" y="368" text-anchor="middle" fill="#666666">40</text>
-<line x1="610.0" x2="610.0" y1="70" y2="350" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/><text x="610.0" y="368" text-anchor="middle" fill="#666666">60</text><text x="604.0" y="64" text-anchor="end" fill="#666666">the display</text>
-<text x="20" y="96" fill="#191919">Pathogenic</text>
-<path d="M190.0,84 H567.4 a4,4 0 0 1 4,4 V98 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="545.6" x2="596.0" y1="93" y2="93" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="571.4" cy="93" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="97.5" fill="#191919">54 <tspan fill="#666666">(51 to 58)</tspan></text>
-<text x="20" y="130" fill="#191919">Hollow Knight</text>
-<path d="M190.0,118 H540.4 a4,4 0 0 1 4,4 V132 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="477.0" x2="596.0" y1="127" y2="127" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="544.4" cy="127" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="131.5" fill="#191919">51 <tspan fill="#666666">(41 to 58)</tspan></text>
-<text x="20" y="164" fill="#191919">Tails of Iron</text>
-<path d="M190.0,152 H472.4 a4,4 0 0 1 4,4 V166 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="441.3" x2="498.0" y1="161" y2="161" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="476.4" cy="161" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="165.5" fill="#191919">41 <tspan fill="#666666">(36 to 44)</tspan></text>
-<text x="20" y="198" fill="#191919">Hades</text>
-<path d="M190.0,186 H424.2 a4,4 0 0 1 4,4 V200 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="371.3" x2="490.3" y1="195" y2="195" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="428.2" cy="195" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="199.5" fill="#191919">34 <tspan fill="#666666">(26 to 43)</tspan></text>
-<text x="20" y="232" fill="#191919">Blue Fire</text>
-<path d="M190.0,220 H364.9 a4,4 0 0 1 4,4 V234 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="322.3" x2="393.0" y1="229" y2="229" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="368.9" cy="229" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="233.5" fill="#191919">26 <tspan fill="#666666">(19 to 29)</tspan></text>
-<text x="20" y="266" fill="#191919">Wanderburg</text>
-<path d="M190.0,254 H306.4 a4,4 0 0 1 4,4 V268 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="302.0" x2="337.0" y1="263" y2="263" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="310.4" cy="263" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="267.5" fill="#191919">17 <tspan fill="#666666">(16 to 21)</tspan></text>
-<text x="20" y="300" fill="#191919">Skyrim Special Edition</text>
-<path d="M190.0,288 H283.8 a4,4 0 0 1 4,4 V302 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="280.3" x2="295.0" y1="297" y2="297" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="287.8" cy="297" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="301.5" fill="#191919">14 <tspan fill="#666666">(13 to 15)</tspan></text>
-<text x="20" y="334" fill="#191919">Ghost of a Tale</text>
-<path d="M190.0,322 H273.5 a4,4 0 0 1 4,4 V336 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
-<line x1="267.0" x2="288.0" y1="331" y2="331" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="277.5" cy="331" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
-<text x="632.0" y="335.5" fill="#191919">12 <tspan fill="#666666">(11 to 14)</tspan></text>
+<line x1="190.0" x2="190.0" y1="70" y2="554" stroke="#c2c2c2"/><text x="190.0" y="572" text-anchor="middle" fill="#666666">0</text>
+<line x1="330.0" x2="330.0" y1="70" y2="554" stroke="#e7e7e7"/><text x="330.0" y="572" text-anchor="middle" fill="#666666">20</text>
+<line x1="470.0" x2="470.0" y1="70" y2="554" stroke="#e7e7e7"/><text x="470.0" y="572" text-anchor="middle" fill="#666666">40</text>
+<line x1="610.0" x2="610.0" y1="70" y2="554" stroke="#666666" stroke-width="1.5" stroke-dasharray="6 4"/><text x="610.0" y="572" text-anchor="middle" fill="#666666">60</text><text x="604.0" y="64" text-anchor="end" fill="#666666">the display</text>
+<text x="20" y="96" fill="#191919">Absolum</text>
+<path d="M190.0,84 H605.6 a4,4 0 0 1 4,4 V98 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="603.0" x2="617.0" y1="93" y2="93" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="609.6" cy="93" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="97.5" fill="#191919">60 <tspan fill="#666666">(59 to 61)</tspan></text>
+<text x="20" y="130" fill="#191919">ANIMAL WELL</text>
+<path d="M190.0,118 H605.3 a4,4 0 0 1 4,4 V132 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="603.0" x2="610.0" y1="127" y2="127" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="609.3" cy="127" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="131.5" fill="#191919">60 <tspan fill="#666666">(59 to 60)</tspan></text>
+<text x="20" y="164" fill="#191919">Well Dweller</text>
+<path d="M190.0,152 H600.0 a4,4 0 0 1 4,4 V166 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="561.0" x2="617.0" y1="161" y2="161" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="604.0" cy="161" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="165.5" fill="#191919">59 <tspan fill="#666666">(53 to 61)</tspan></text>
+<text x="20" y="198" fill="#191919">Pathogenic</text>
+<path d="M190.0,186 H567.4 a4,4 0 0 1 4,4 V200 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="545.6" x2="596.0" y1="195" y2="195" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="571.4" cy="195" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="199.5" fill="#191919">54 <tspan fill="#666666">(51 to 58)</tspan></text>
+<text x="20" y="232" fill="#191919">Hollow Knight</text>
+<path d="M190.0,220 H540.4 a4,4 0 0 1 4,4 V234 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="477.0" x2="596.0" y1="229" y2="229" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="544.4" cy="229" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="233.5" fill="#191919">51 <tspan fill="#666666">(41 to 58)</tspan></text>
+<text x="20" y="266" fill="#191919">Tails of Iron</text>
+<path d="M190.0,254 H472.4 a4,4 0 0 1 4,4 V268 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="441.3" x2="498.0" y1="263" y2="263" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="476.4" cy="263" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="267.5" fill="#191919">41 <tspan fill="#666666">(36 to 44)</tspan></text>
+<text x="20" y="300" fill="#191919">Hades</text>
+<path d="M190.0,288 H424.2 a4,4 0 0 1 4,4 V302 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="371.3" x2="490.3" y1="297" y2="297" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="428.2" cy="297" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="301.5" fill="#191919">34 <tspan fill="#666666">(26 to 43)</tspan></text>
+<text x="20" y="334" fill="#191919">Blue Fire</text>
+<path d="M190.0,322 H364.9 a4,4 0 0 1 4,4 V336 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="322.3" x2="393.0" y1="331" y2="331" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="368.9" cy="331" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="335.5" fill="#191919">26 <tspan fill="#666666">(19 to 29)</tspan></text>
+<text x="20" y="368" fill="#191919">Sonic Generations</text>
+<path d="M190.0,356 H363.8 a4,4 0 0 1 4,4 V370 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="323.0" x2="386.0" y1="365" y2="365" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="367.8" cy="365" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="369.5" fill="#191919">25 <tspan fill="#666666">(19 to 28)</tspan></text>
+<text x="20" y="402" fill="#191919">Wanderburg</text>
+<path d="M190.0,390 H306.4 a4,4 0 0 1 4,4 V404 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="302.0" x2="337.0" y1="399" y2="399" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="310.4" cy="399" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="403.5" fill="#191919">17 <tspan fill="#666666">(16 to 21)</tspan></text>
+<text x="20" y="436" fill="#191919">Skyrim Special Edition</text>
+<path d="M190.0,424 H283.8 a4,4 0 0 1 4,4 V438 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="280.3" x2="295.0" y1="433" y2="433" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="287.8" cy="433" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="437.5" fill="#191919">14 <tspan fill="#666666">(13 to 15)</tspan></text>
+<text x="20" y="470" fill="#191919">Valheim</text>
+<path d="M190.0,458 H282.9 a4,4 0 0 1 4,4 V472 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="246.0" x2="316.0" y1="467" y2="467" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="286.9" cy="467" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="471.5" fill="#191919">14 <tspan fill="#666666">(8 to 18)</tspan></text>
+<text x="20" y="504" fill="#191919">Another Crab's Treasure</text>
+<path d="M190.0,492 H274.8 a4,4 0 0 1 4,4 V506 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="260.0" x2="288.0" y1="501" y2="501" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="278.8" cy="501" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="505.5" fill="#191919">13 <tspan fill="#666666">(10 to 14)</tspan></text>
+<text x="20" y="538" fill="#191919">Ghost of a Tale</text>
+<path d="M190.0,526 H273.5 a4,4 0 0 1 4,4 V540 a4,4 0 0 1 -4,4 H190.0 Z" fill="#257de0"/>
+<line x1="267.0" x2="288.0" y1="535" y2="535" stroke="#191919" stroke-width="2" stroke-linecap="round"/><circle cx="277.5" cy="535" r="4" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="632.0" y="539.5" fill="#191919">12 <tspan fill="#666666">(11 to 14)</tspan></text>
 </svg>
