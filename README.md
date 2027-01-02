@@ -65,7 +65,7 @@ Deep Rock Galactic makes about 35 and TUNIC about 27. Those two, Rain World and 
 
 ## The AYN Odin 3
 
-A handheld with its controls on both sides of the screen, and the strongest device Cornerstone runs on so far.
+A handheld with its controls on both sides of the screen, and a much faster chip than the Orange Pi's.
 
 | | |
 |---|---|
