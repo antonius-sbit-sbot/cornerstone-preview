@@ -63,6 +63,49 @@ Absolum, ANIMAL WELL, Well Dweller, Sonic Generations and Valheim are estimates,
 
 Deep Rock Galactic makes about 35 and TUNIC about 27. Those two, Rain World and Subnautica get measured again before they go into the chart. Supraland starts, but we haven't recorded it in play yet.
 
+## The AYN Odin 3
+
+A handheld with its controls on both sides of the screen, and the strongest device Cornerstone runs on so far.
+
+| | |
+|---|---|
+| **Processor** | Qualcomm Snapdragon 8 Elite, 64-bit ARM, 8 cores: 2 at up to 4.1 GHz and 6 at up to 3.5 GHz |
+| **Graphics** | Adreno 830, part of the same chip |
+| **Memory** | 16 GB, shared by everything |
+| **Screen** | 1920x1080, up to 120 pictures per second |
+| **System** | SteamOS for 64-bit ARM, with Linux 7.4 |
+
+Cornerstone is the same here as on the Orange Pi, and so is the way Windows games are translated. Testing has only begun, so there is one measured game so far, and a hard one.
+
+### Phantom Blade Zero on the Odin
+
+New, heavy and made for big graphics cards. It runs, but slowly.
+
+<img src="pictures/phantom-blade-zero.webp" width="640" alt="Phantom Blade Zero in play on the AYN Odin 3: the fight on the moving wagon">
+
+[Video, half a minute of the fight](videos/phantom-blade-zero.mp4), recorded on the device while someone was playing, without sound.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="pictures/phantom-blade-zero-speed-dark.svg">
+  <img src="pictures/phantom-blade-zero-speed-light.svg" alt="Phantom Blade Zero on the AYN Odin 3, pictures per second over 20 seconds of play: 17 on average, 13 to 19">
+</picture>
+
+| Measured in the fight on the wagon | |
+|---|---|
+| **Pictures per second** | 17 on average, 13 to 19 |
+| **Picture** | 1280x720, everything in the game's menu at its lowest |
+| **Processor** | 22 % busy with the game |
+| **Graphics chip** | 95 % busy with the game: this is the limit |
+| **Memory** | 3.1 GB for the game's programs, without what the graphics chip holds |
+| **Hottest point of the chip** | 98 °C |
+| **Translated by** | Valve's Proton 11 for ARM64, Direct3D 12 over Vulkan |
+
+The training fight before it makes about 25. The device was recording its own picture at the same time, so without that the game may be a little faster.
+
+Not right yet: the fog sometimes lights up bright green for a few seconds, and one film shows a test picture instead. The game also crashed once, before these numbers were taken.
+
+Don't compare this number with the Orange Pi's chart: it is another device, and a much heavier game.
+
 ## How much power it takes
 
 The Orange Pi needs little, even in the middle of a game:
@@ -83,7 +126,7 @@ Cornerstone itself is made to take next to nothing. When nobody presses a button
 | Device | What it is | |
 |---|---|---|
 | **Orange Pi 5 Plus** | a small board at a TV | where Cornerstone is built and measured |
-| **AYN Odin 3** | an ARM handheld | being tested |
+| **AYN Odin 3** | an ARM handheld | being tested, [first game measured](#the-ayn-odin-3) |
 | **MacBook Air M1** | Apple's ARM laptop, with Linux on it | being tested |
 
 More ARM devices like these will follow, whenever we can get our hands on one.
